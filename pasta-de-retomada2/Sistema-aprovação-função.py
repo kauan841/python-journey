@@ -1,10 +1,11 @@
-nota_do_aluno = int(input('Digite a sua nota : '))
+nota_do_aluno = float(input('Digite a sua nota: '))
 
 
+def verificar_nota(nota):
+    resultado = 'Aprovado' if nota >= 7 else 'Reprovado'
+    return resultado
 
-def verificar_nota (a):
-    resultado = 'aprovado' if nota_do_aluno >= 7 else 'reprovado'
-    return print(resultado)
 
+resultado = verificar_nota(nota_do_aluno)
 
-verificar_nota(nota_do_aluno)
+print(f'Resultado: {resultado}')
